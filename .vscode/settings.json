@@ -1,0 +1,6 @@
+{
+  "python-envs.defaultEnvManager": "ms-python.python:venv",
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "editor.tabCompletion": "on",
+  "editor.suggestSelection": "first"
+}
