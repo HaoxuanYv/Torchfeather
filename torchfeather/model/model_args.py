@@ -76,3 +76,6 @@ class DeepSeekV3ModelArgs:
         6 * (nparams_dense - nparams_embedding + nparams_sparse_active)
         + 6 * n_layers * n_heads * head_dims * seq_len
       )
+
+      # 6 * P * N (transformer总计算量， p:参数量，n:token)
+      return nparams, num_flops_per_token
